@@ -1,0 +1,17 @@
+[project]
+name = "fde-05-agentic-workflows"
+version = "0.1.0"
+description = "Dispute-triage agent: tool calling, memory, orchestration, human approvals - FDE learning portfolio project 5"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]  # FastAPI's Depends()/Header() in defaults is idiomatic
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
